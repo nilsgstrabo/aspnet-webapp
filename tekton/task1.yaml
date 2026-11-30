@@ -55,7 +55,7 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
-  - image: alpine
+  - image: alpinelatest
     name: sayhello
     securityContext:
       privileged: false
@@ -74,8 +74,6 @@ spec:
         mountPath: /.ssh
       - name: source-volume
         mountPath: /var/source
-      - name: source-volume2
-        mountPath: /var/source2
     # volumeMounts:
     # - name: host-fs
     #   mountPath: /host
