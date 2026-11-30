@@ -102,6 +102,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
+
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
@@ -123,7 +124,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 1000
+      runAsUser: 0
     script: |
       #!/usr/bin/env sh
       echo goodbye $(hostname)
