@@ -60,7 +60,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 0
+      runAsUser: 1000
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
@@ -102,7 +102,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-
+      exit 1
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
