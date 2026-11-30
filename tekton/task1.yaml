@@ -33,6 +33,19 @@ spec:
   volumes:
     - name: source-volume
       emptyDir: {}
+  sidecars:
+  - image: alpine:latest
+    name: logger
+    securityContext:
+      privileged: false
+      allowPrivilegeEscalation: false
+      runAsUser: 1000
+    script: |
+      #!/usr/bin/env sh
+      while true; do
+        printf 'hello\n'
+        sleep 0.1
+      done
   steps:
   - image: alpine/git
     name: clone
@@ -60,7 +73,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 0
+      runAsUser: 1000
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
