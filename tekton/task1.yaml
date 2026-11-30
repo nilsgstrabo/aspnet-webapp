@@ -55,12 +55,12 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
-  - image: alpinelatest
+  - image: alpine
     name: sayhello
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 1000
+      runAsUser: 0
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
