@@ -103,8 +103,6 @@ spec:
       echo ""
       ls /var/source
 
-      echo "nonexisting-param: $(params.nonexisting_param)"
-
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
