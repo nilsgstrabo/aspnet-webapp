@@ -55,6 +55,7 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
+        sleep 10
   - image: alpine
     name: sayhello
     securityContext:
@@ -102,6 +103,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
+      sleep 10
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
