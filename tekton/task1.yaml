@@ -102,7 +102,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-
+      sleep 60
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
