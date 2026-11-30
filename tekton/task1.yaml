@@ -30,7 +30,6 @@ spec:
       default: vard_task
     - name: ALPINE_IMAGE
       default: alpine:latest
-    - name: NONEXISTING
   volumes:
     - name: source-volume
       emptyDir: {}
@@ -88,7 +87,7 @@ spec:
       echo "VAR_B: $(params.VAR_B)"
       echo "VAR_C: $(params.VAR_C)"
       echo "VAR_D: $(params.VAR_D)"
-
+      
       echo "pipeline-type: $(params.radix.pipeline-type)"
       echo "environment: $(params.radix.environment)"
       echo "git-ssh-url: $(params.radix.git-ssh-url)"
@@ -103,6 +102,8 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
+
+      echo "nonexisting-param: $(params.nonexisting_param)"
 
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
