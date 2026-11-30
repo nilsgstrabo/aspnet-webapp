@@ -28,8 +28,8 @@ spec:
           value: $(params.VAR_C)
         - name: ALPINE_IMAGE
           value: $(params.ALPINE_IMAGE)
-    - name: test-github
-      taskRef:
-        name: test-github
-      runAfter:
-        - some-build-task
+    # - name: test-github
+    #   taskRef:
+    #     name: test-github
+    #   runAfter:
+    #     - some-build-task
