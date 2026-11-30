@@ -197,7 +197,7 @@ spec:
         ASPNETCORE_URLS: http://*:5005
       resources:
         requests:
-          cpu: 50m
+          cpu: 51m
           memory: 100M
         limits:
           cpu: 1000m
