@@ -30,6 +30,7 @@ spec:
       default: vard_task
     - name: ALPINE_IMAGE
       default: alpine:latest
+    - name: BLABLA
   volumes:
     - name: source-volume
       emptyDir: {}
