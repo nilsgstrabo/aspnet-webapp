@@ -131,7 +131,7 @@ spec:
     script: |
       #!/usr/bin/env sh
       echo goodbye $(hostname)
-      sleep 30
+      sleep 31
       :
 
 # echo "pipeline-type: $(params.radix.pipeline-type)"
