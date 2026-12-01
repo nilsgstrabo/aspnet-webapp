@@ -58,7 +58,6 @@ spec:
         sleep 10
   - image: alpine
     name: sayhello
-    onError: continue
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
