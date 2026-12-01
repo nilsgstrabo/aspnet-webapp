@@ -58,6 +58,7 @@ spec:
         sleep 10
   - image: alpine
     name: sayhello
+    onError: continue
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
@@ -104,7 +105,7 @@ spec:
       echo ""
       ls /var/source
       sleep 10
-
+    exit 1
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
