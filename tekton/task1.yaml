@@ -56,6 +56,7 @@ spec:
         cat /var/source/repo/README.md && \
         ls -lha /var/source
         sleep 10
+        exit 1
   - image: alpine
     name: sayhello
     securityContext:
@@ -75,8 +76,6 @@ spec:
         mountPath: /.ssh
       - name: source-volume
         mountPath: /var/source
-      - name: source-volume2
-        mountPath: /var/source2
     # volumeMounts:
     # - name: host-fs
     #   mountPath: /host
