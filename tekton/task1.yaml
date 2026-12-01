@@ -33,6 +33,9 @@ spec:
   volumes:
     - name: source-volume
       emptyDir: {}
+    - name: somevol
+      secret:
+        secretName: radix-private-image-hubs
   steps:
   - image: alpine/git
     name: clone
@@ -45,6 +48,8 @@ spec:
         mountPath: /.ssh
       - name: source-volume
         mountPath: /var/source
+      - name: somevol
+        mountPath: /var/somevol
     command:
       - /bin/sh
       - -c
