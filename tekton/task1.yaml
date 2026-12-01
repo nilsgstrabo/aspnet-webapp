@@ -30,6 +30,7 @@ spec:
       default: vard_task
     - name: ALPINE_IMAGE
       default: alpine:latest
+    - name: NONEXISTING
   volumes:
     - name: source-volume
       emptyDir: {}
@@ -56,7 +57,7 @@ spec:
         cat /var/source/repo/README.md && \
         ls -lha /var/source
         sleep 10
-  - image: alpinelatest
+  - image: alpine
     name: sayhello
     securityContext:
       privileged: false
