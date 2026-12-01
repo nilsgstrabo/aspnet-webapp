@@ -61,7 +61,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 0
+      runAsUser: 1000
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
@@ -75,6 +75,8 @@ spec:
         mountPath: /.ssh
       - name: source-volume
         mountPath: /var/source
+      - name: source-volume2
+        mountPath: /var/source2
     # volumeMounts:
     # - name: host-fs
     #   mountPath: /host
