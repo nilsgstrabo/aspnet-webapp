@@ -30,7 +30,6 @@ spec:
       default: vard_task
     - name: ALPINE_IMAGE
       default: alpine:latest
-    - name: BLABLA
   volumes:
     - name: source-volume
       emptyDir: {}
@@ -56,6 +55,7 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
+        sleep 10
   - image: alpine
     name: sayhello
     securityContext:
@@ -103,7 +103,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-      sleep 11
+      sleep 10
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
