@@ -30,6 +30,7 @@ spec:
       default: vard_task
     - name: ALPINE_IMAGE
       default: alpine:latest
+    - name: ALPINE_IMAGE2
   volumes:
     - name: source-volume
       emptyDir: {}
@@ -61,7 +62,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 0
+      runAsUser: 1000
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
