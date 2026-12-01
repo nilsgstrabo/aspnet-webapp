@@ -55,7 +55,7 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
-        sleep 30
+        sleep 31
   - image: alpine
     name: sayhello
     securityContext:
