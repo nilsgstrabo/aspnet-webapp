@@ -104,7 +104,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-      sleep 30
+      sleep 31
       exit 1
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
