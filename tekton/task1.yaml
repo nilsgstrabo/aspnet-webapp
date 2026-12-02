@@ -36,6 +36,7 @@ spec:
   steps:
   - image: alpine/git
     name: clone
+    onError: continue
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
@@ -56,6 +57,7 @@ spec:
         cat /var/source/repo/README.md && \
         ls -lha /var/source
         sleep 30
+        exit 1
   - image: alpine
     name: sayhello
     onError: stopAndFail
