@@ -46,8 +46,6 @@ spec:
         mountPath: /.ssh
       - name: source-volume
         mountPath: /var/source
-      - name: source-volume2
-        mountPath: /var/source2
     command:
       - /bin/sh
       - -c
@@ -65,7 +63,7 @@ spec:
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
-      runAsUser: 1000
+      runAsUser: 0
     env:
       - name: AZURE_CLIENT_ID
         value: $(params.AZURE_CLIENT_ID)
