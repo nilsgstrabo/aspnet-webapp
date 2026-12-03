@@ -106,7 +106,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-      sleep 360
+      sleep 10
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
@@ -133,7 +133,7 @@ spec:
     script: |
       #!/usr/bin/env sh
       echo goodbye $(hostname)
-      sleep 10
+      sleep 360
       exit 2
       :
 
