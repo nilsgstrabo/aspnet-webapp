@@ -58,7 +58,7 @@ spec:
         ls -lha /var/source
         sleep 10
         exit 1
-  - image: alpinelatest
+  - image: alpine
     name: sayhello
     # onError: continue
     securityContext:
