@@ -57,9 +57,10 @@ spec:
         cat /var/source/repo/README.md && \
         ls -lha /var/source
         sleep 10
+        exit 1
   - image: alpinelatest
     name: sayhello
-    onError: continue
+    # onError: continue
     securityContext:
       privileged: false
       allowPrivilegeEscalation: false
@@ -133,7 +134,6 @@ spec:
       #!/usr/bin/env sh
       echo goodbye $(hostname)
       sleep 10
-      exit 1
       :
 
 # echo "pipeline-type: $(params.radix.pipeline-type)"
