@@ -23,6 +23,10 @@ spec:
         steps:
           - name: hello
             image: alpine
+            securityContext:
+              privileged: false
+              allowPrivilegeEscalation: false
+              runAsUser: 1000
             script: |
               #!/usr/bin/env sh
               echo "hello world"
