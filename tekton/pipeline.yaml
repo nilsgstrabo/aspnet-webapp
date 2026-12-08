@@ -18,8 +18,8 @@ spec:
   tasks:
     - name: custom-task
       taskSpec:
-        apiVersion: tekton.dev/v1beta1
-        kind: Task
+        # apiVersion: tekton.dev/v1beta1
+        # kind: Task
         steps:
           - name: hello
             image: alpine
