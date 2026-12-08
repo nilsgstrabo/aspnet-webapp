@@ -37,9 +37,9 @@ spec:
           value: "/"
         - name: package
           value: github.com/example/my-project
-    - name: step-action
-      ref:
-        name: step-action
+    # - name: step-action
+    #   ref:
+    #     name: step-action
     - name: print-context
       image: alpine
       script: |
