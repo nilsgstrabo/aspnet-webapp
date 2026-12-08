@@ -16,6 +16,16 @@ spec:
     - name: UNDEFINED
       default: dflt
   tasks:
+    - name: custom-task
+      taskSpec:
+        # apiVersion: tekton.dev/v1beta1
+        # kind: Task
+        steps:
+          - name: hello
+            image: alpine
+            script: |
+              #!/usr/bin/env sh
+              echo "hello world"
     - name: some-build-task
       taskRef:
         name: chat
