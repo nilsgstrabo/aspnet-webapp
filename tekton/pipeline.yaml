@@ -33,3 +33,17 @@ spec:
         name: test-github
       # runAfter:
       #   - some-build-task
+    - name: another-task
+      taskRef:
+        resolver: git
+        params:
+        - name: url
+          value: https://github.com/tektoncd/catalog.git
+        - name: revision
+          value: main
+        - name: pathInRepo
+          value: task/yq/0.5/yq.yaml
+        - name: SCRIPT
+          value: |
+            #!/bin/sh
+            yq --version
