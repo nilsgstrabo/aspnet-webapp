@@ -8,30 +8,30 @@ spec:
       runAsUser: 65534 # nobody
 
   steps:
-    - name: yq
-      ref:
-        resolver: git
-        params:
-        - name: url
-          value: https://github.com/tektoncd-catalog/golang
-        - name: revision
-          value: main
-        - name: pathInRepo
-          value: stepaction/golang-build/golang-build.yaml
-    # - name: test
+    # - name: yq
     #   ref:
-    #     resolver: hub
+    #     resolver: git
     #     params:
-    #       - name: type
-    #         value: artifact
-    #       - name: kind
-    #         value: stepaction
-    #       - name: catalog
-    #         value: pac-stepactions
-    #       - name: name
-    #         value: stepaction-test
-    #       - name: version
-    #         value: "0.1.0"    
+    #     - name: url
+    #       value: https://github.com/tektoncd-catalog/golang
+    #     - name: revision
+    #       value: main
+    #     - name: pathInRepo
+    #       value: stepaction/golang-build/golang-build.yaml
+    - name: test
+      ref:
+        resolver: hub
+        params:
+          - name: type
+            value: artifact
+          - name: kind
+            value: stepaction
+          - name: catalog
+            value: pac-stepactions
+          - name: name
+            value: stepaction-test
+          - name: version
+            value: "0.1.0"    
     # - name: build
     #   ref:
     #     resolver: hub
