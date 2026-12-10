@@ -8,16 +8,16 @@ spec:
       runAsUser: 65534 # nobody
 
   steps:
-    # - name: yq
-    #   ref:
-    #     resolver: git
-    #     params:
-    #     - name: url
-    #       value: https://github.com/tektoncd-catalog/golang
-    #     - name: revision
-    #       value: main
-    #     - name: pathInRepo
-    #       value: stepaction/golang-build/golang-build.yaml
+    - name: yq
+      ref:
+        resolver: git
+        params:
+        - name: url
+          value: https://github.com/tektoncd-catalog/golang
+        - name: revision
+          value: main
+        - name: pathInRepo
+          value: stepaction/golang-build/golang-build.yaml
     # - name: test
     #   ref:
     #     resolver: hub
