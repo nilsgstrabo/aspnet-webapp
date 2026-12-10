@@ -93,7 +93,7 @@ spec:
     - name: test
       projected:
         sources:
-          secret:
-            name: git-ssh-keys
+          - secret:
+              name: git-ssh-keys
     - name: source-volume
       emptyDir: { }
