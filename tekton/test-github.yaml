@@ -90,10 +90,10 @@ spec:
         ls -lah /var/source/app
 
   volumes:
-    - name: test
-      projected:
-        sources:
-          - secret:
-              name: git-ssh-keys
+    # - name: test
+    #   projected:
+    #     sources:
+    #       - secret:
+    #           name: git-ssh-keys
     - name: source-volume
       emptyDir: { }
