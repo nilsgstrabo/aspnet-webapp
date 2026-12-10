@@ -92,6 +92,6 @@ spec:
   volumes:
     - name: test
       secret:
-        secretName: $(radix.git-deploy-key)
+        secretName: git-ssh-keys
     - name: source-volume
       emptyDir: { }
