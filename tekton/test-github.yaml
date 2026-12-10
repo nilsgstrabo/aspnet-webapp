@@ -91,7 +91,9 @@ spec:
 
   volumes:
     - name: test
-      secret:
-        secretName: git-ssh-keys
+      projected:
+        sources:
+          secret:
+            name: git-ssh-keys
     - name: source-volume
       emptyDir: { }
