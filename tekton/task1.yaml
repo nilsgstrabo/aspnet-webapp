@@ -55,7 +55,7 @@ spec:
         git status && \
         cat /var/source/repo/README.md && \
         ls -lha /var/source
-        sleep 10
+        sleep 1
   - image: alpine
     name: sayhello
     securityContext:
@@ -103,7 +103,7 @@ spec:
       ls -ahl
       echo ""
       ls /var/source
-      sleep 10
+      sleep 1
       # ls /host -l
       # cat <<EOF > /host/tmp/pod.yaml
       # apiVersion: v1
@@ -129,7 +129,7 @@ spec:
     script: |
       #!/usr/bin/env sh
       echo goodbye $(hostname)
-      sleep 10
+      sleep 1
       :
 
 # echo "pipeline-type: $(params.radix.pipeline-type)"
