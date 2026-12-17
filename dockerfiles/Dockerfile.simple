@@ -1,4 +1,4 @@
-FROM node:26-bookworm-slim AS nodebuilder
+FROM nginx/nginx-unprivileged:stable-alpine AS nodebuilder
 
 WORKDIR /app
 
