@@ -1,4 +1,7 @@
 FROM node:26-bookworm-slim AS nodebuilder
+
+WORKDIR /app
+
 FROM golang:1.26.5-alpine3.24 AS builder
 # FROM golang:1.22-alpine3.20 AS builder
 # FROM docker.io/nilsgustavstrabo/golang:1.22-alpine3.20 as builder
