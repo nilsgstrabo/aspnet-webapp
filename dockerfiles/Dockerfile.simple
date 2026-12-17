@@ -2,6 +2,8 @@ FROM node:26-bookworm-slim AS nodebuilder
 
 WORKDIR /app
 
+RUN echo "hello world 90" > /app/hello.txt
+
 FROM golang:1.26.5-alpine3.24 AS builder
 # FROM golang:1.22-alpine3.20 AS builder
 # FROM docker.io/nilsgustavstrabo/golang:1.22-alpine3.20 as builder
@@ -42,6 +44,7 @@ FROM alpine:3.24
 COPY --from=builder /api /usr/local/bin/api
 COPY --from=builder /api /usr/local/bin/api2
 COPY --from=builder /mysecrets.txt /mysecrets.txt
+COPY --from=nodebuilder /app/hello.txt /hello.txt
 COPY image.webp image.webp
 RUN apk update && apk add --no-cache curl bind-tools
 COPY /images /localimages
